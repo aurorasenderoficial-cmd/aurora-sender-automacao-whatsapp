@@ -41,15 +41,6 @@ A proposta central combina escala de envios com cadência humana (simulação de
   <img src="./aurora-sender-2027.png" alt="Aurora Sender 2027 — Posicionamento e visão geral" width="100%" />
 </p>
 
-<details>
-  <summary><strong>Banners de campanha (criativos promocionais)</strong></summary>
-  <br />
-  <p align="center">
-    <img src="./1779881006311rpno1.jpeg" alt="Banner de campanha 1 — Chamada direta para WhatsApp" width="48%" />
-    <img src="./17810134441588rbvz.jpeg" alt="Banner de campanha 2 — Apresentação institucional" width="48%" />
-  </p>
-</details>
-
 ### Demonstrações em Vídeo
 
 * **YouTube (Demonstração completa):** [![Assistir no YouTube](https://img.shields.io/badge/YouTube-Demonstra%C3%A7%C3%A3o%20Completa-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rAT6uqHTYtw?si=EN23g5qCvYKoPPTc)
