@@ -9,13 +9,21 @@
 
 ---
 
-## Visão Geral
+## Sumário
+
+* [Visão Geral & Acesso Rápido](#visão-geral--acesso-rápido)
+* [Apresentação Visual & Vídeos](#apresentação-visual--vídeos)
+* [Arquitetura de Funcionalidades](#arquitetura-de-funcionalidades)
+* [Aurora AI Engine V5](#aurora-ai-engine-v5--auto-atendimento-247)
+* [Canais Oficiais & Conformidade](#canais-oficiais--conformidade)
+
+---
+
+## Visão Geral & Acesso Rápido
 
 O **Aurora Sender** é uma plataforma proprietária de automação profissional para WhatsApp (com posicionamento voltado a 2027 e histórico declarado desde 2024), projetada para unificar **disparos segmentados**, **rotação inteligente de mensagens**, **atendimento automatizado com IA** e **monitoramento operacional** em um único painel.
 
 A proposta central combina escala de envios com cadência humana (simulação de digitação, *delay* orgânico e divisão de carga entre múltiplos ramais), reduzindo gargalos de triagem e acompanhamento comercial.
-
-### Acesso Rápido
 
 | Canal | Finalidade | Destino |
 | :--- | :--- | :--- |
@@ -25,37 +33,40 @@ A proposta central combina escala de envios com cadência humana (simulação de
 
 ---
 
-## Demonstração em Vídeo
+## Apresentação Visual & Vídeos
 
-[![Aurora Sender - Seu Whatsapp no piloto Automático!](https://img.youtube.com/vi/rAT6uqHTYtw/hqdefault.jpg)](https://youtu.be/rAT6uqHTYtw?si=EN23g5qCvYKoPPTc)
+### Banner Principal (Posicionamento 2027)
 
-▶️ **[Assistir demonstração completa no YouTube](https://youtu.be/rAT6uqHTYtw?si=EN23g5qCvYKoPPTc)**
+<p align="center">
+  <img src="./aurora-sender-2027.png" alt="Aurora Sender 2027 — Posicionamento e visão geral" width="100%" />
+</p>
+
+<details>
+  <summary><strong>Banners de campanha (criativos promocionais)</strong></summary>
+  <br />
+  <p align="center">
+    <img src="./1779881006311rpno1.jpeg" alt="Banner de campanha 1 — Chamada direta para WhatsApp" width="48%" />
+    <img src="./17810134441588rbvz.jpeg" alt="Banner de campanha 2 — Apresentação institucional" width="48%" />
+  </p>
+</details>
+
+### Demonstrações em Vídeo
+
+* **YouTube (Demonstração completa):** [![Assistir no YouTube](https://img.shields.io/badge/YouTube-Demonstra%C3%A7%C3%A3o%20Completa-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/rAT6uqHTYtw?si=EN23g5qCvYKoPPTc)
+* **TikTok (Visão rápida):** [![Assistir no TikTok](https://img.shields.io/badge/TikTok-Vis%C3%A3o%20R%C3%A1pida-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@aurorasender.oficial/video/7723034262030650632)
+
 
 ---
 
 ## Arquitetura de Funcionalidades
 
-### 1. Disparos em Massa & Campanhas
-* Suporte a **textos, imagens e vídeos** com simulação de comportamento humano.
-* **Rotação dinâmica** de variações para mitigar padrões repetitivos.
-* **Simulação de digitação**, *delay* orgânico e **múltiplos ramais** com divisão de carga.
-
-### 2. Dashboard de Controle
-* Visão consolidada com atualização em tempo real (a cada **5 segundos**).
-* Controles de **iniciar, pausar e parar** em um clique.
-* Monitoramento de status **Online/Offline** ao vivo e balanceamento entre ramais.
-
-### 3. Analytics & Gestão de Leads
-* Histórico completo de envios, captura de leads e rastreamento de erros em tempo real.
-* **Higienização de listas** e **exportação em CSV** para integração com fluxos comerciais.
-
-### 4. Grupos & Segmentação
-* Gestão de grupos, importação de alvos e **entrada automática por convite**.
-* Agrupamentos estilo CRM com sincronização automática e filtros de segmentação.
-
-### 5. Anúncios, Rotação Inteligente & Status WA
-* Rotação aleatória de CTAs, textos, mídias e *templates* para variação de abordagem.
-* Agendamento diário e semanal de publicações no **Status (Story)**, com operação mesmo com o dispositivo offline.
+| Módulo | Capacidades Principais |
+| :--- | :--- |
+| **1. Disparos em Massa & Campanhas** | Envio de textos, imagens e vídeos; rotação dinâmica de variações; simulação de digitação, *delay* orgânico e divisão de carga entre múltiplos ramais. |
+| **2. Dashboard de Controle** | Visão consolidada com atualização em tempo real (a cada **5 segundos**), controles de iniciar/pausar/parar em um clique, status Online/Offline e balanceamento. |
+| **3. Analytics & Gestão de Leads** | Histórico completo de envios, captura de leads, rastreamento de erros em tempo real, higienização de listas e exportação em **CSV**. |
+| **4. Grupos & Segmentação** | Gestão de grupos, importação de alvos, entrada automática por convite, agrupamentos estilo CRM com sincronização e filtros de segmentação. |
+| **5. Anúncios, Rotação & Status WA** | Rotação aleatória de CTAs, textos, mídias e *templates*; agendamento diário/semanal no Status (Story), com operação declarada mesmo com o dispositivo offline. |
 
 ---
 
@@ -74,15 +85,13 @@ Motor semântico estruturado em **6 sistemas ativos** para triagem contínua, qu
 
 ---
 
-## Canais Oficiais
+## Canais Oficiais & Conformidade
 
 * **Site Oficial:** [aurorasender.dpdns.org](https://www.aurorasender.dpdns.org/landing.html)
 * **YouTube:** [Aurora Sender](https://youtu.be/rAT6uqHTYtw?si=EN23g5qCvYKoPPTc)
+* **TikTok:** [@aurorasender.oficial](https://www.tiktok.com/@aurorasender.oficial/video/7723034262030650632)
 * **Instagram:** [@aurorasender.oficial](https://www.instagram.com/aurorasender.oficial/)
-* **TikTok:** [@aurorasender.oficial](https://www.tiktok.com/@aurorasender.oficial)
 * **X (Twitter):** [@AuroraSender](https://x.com/AuroraSender)
 * **Reddit:** [u/AuroraSender](https://www.reddit.com/user/AuroraSender/)
 
----
-
-> **Nota operacional:** A plataforma apresenta tecnologia proprietária desenvolvida desde 2024 e alerta contra cópias não oficiais. Em operações reais, automações fora da API oficial do WhatsApp permanecem sujeitas às políticas da plataforma e a riscos de restrição de conta, independentemente dos mecanismos anti-ban implementados.
+> **Nota operacional e de conformidade:** A plataforma apresenta tecnologia proprietária desenvolvida desde 2024 e alerta contra cópias não oficiais. Os criativos visuais listados acima são banners de campanha (não capturas de tela do painel). Em operações reais, automações fora da API oficial do WhatsApp permanecem sujeitas às políticas da plataforma e a riscos de restrição de conta, independentemente dos mecanismos anti-ban implementados.
